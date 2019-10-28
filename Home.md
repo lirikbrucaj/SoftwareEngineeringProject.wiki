@@ -1,5 +1,5 @@
 ### Welcome to the SoftwareEngineeringProject wiki!
-Team name: Avengers
+Team name: Avengers minus Spiderman
 
 ### App description
 To be able to take heart rate date taken from fitbit/ wearable device and make people no die.
