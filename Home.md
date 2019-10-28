@@ -16,6 +16,6 @@ To be able to take heart rate date taken from fitbit/ wearable device and make p
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1EDRczs_4by40U2zvlON8aTWdDE5wX2k4XMPHvy8WCW8/edit?usp=sharing)
 
 ### Tools
-* Slack
-* GoogleDocs
-* Android Studio
+* Communication: Slack
+* Documentation: GoogleDocs
+* Development: Android Studio
