@@ -9,3 +9,14 @@ To be able to take heart rate date taken from fitbit/ wearable device and make p
 * Brandon Joseph: bj29826n@pace.edu
 * Laina Posner: lp14629p@pace.edu
 * Angel Rojas: ar46631p@pace.edu
+
+### Product Backlog
+[Product Backlog](https://docs.google.com/spreadsheets/d/1d9OS_vsblDT8hnYYz9GupHJSQIbUFeRPdQWj27O2ZjE/edit?usp=sharing)
+
+### Sprint Backlog
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/1EDRczs_4by40U2zvlON8aTWdDE5wX2k4XMPHvy8WCW8/edit#gid=0)
+
+### Tools
+* Slack
+* GoogleDocs
+* Android Studio
