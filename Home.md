@@ -2,7 +2,7 @@
 Team name: Avengers
 
 ### App description
-To be able to take heart rate date taken from fitbit/ wearable device and make people no die.
+The product is a mobile application that would be able to use user data from their smartphone and/or smartwatch. The application will be able to take in user’s location data and use that information to search for nearby hospitals and medical care if necessary. It will use the government dataset to be able to determine which of the hospitals that were found near the user, and determine which location has the best score and option for the user.
 
 ### Team
 * Lirik Brucaj: lb91729p@pace.edu
