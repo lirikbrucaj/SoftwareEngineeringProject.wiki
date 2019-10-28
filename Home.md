@@ -10,7 +10,7 @@ The product is a mobile application that would be able to use user data from the
 * Laina Posner: lp14629p@pace.edu
 * Angel Rojas: ar46631p@pace.edu
 
-### Team Links
+### Documentation
 * [Product Spec](https://docs.google.com/document/d/1YHGYZgb8rLAPWLSbbLPHsr5hvOdY59-EHdn08T13wu8/edit?usp=sharing)
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1d9OS_vsblDT8hnYYz9GupHJSQIbUFeRPdQWj27O2ZjE/edit?usp=sharing)
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1EDRczs_4by40U2zvlON8aTWdDE5wX2k4XMPHvy8WCW8/edit?usp=sharing)
