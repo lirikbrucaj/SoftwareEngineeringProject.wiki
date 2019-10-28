@@ -1,7 +1,7 @@
 ### Welcome to the SoftwareEngineeringProject wiki!
 Team name: Avengers
 
-###App description: To be able to take heart rate date taken from fitbit/ wearable device and make people no die.
+### App description: To be able to take heart rate date taken from fitbit/ wearable device and make people no die.
 
 ### Team
 * Lirik Brucaj Email: lb91729p@pace.edu
