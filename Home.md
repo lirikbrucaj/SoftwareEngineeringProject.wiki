@@ -2,7 +2,7 @@
 Team name: Avengers
 
 ### App description
-The product is a mobile application that would be able to use user data from their smartphone and/or smartwatch. The application will be able to take in user’s location data and use that information to search for nearby hospitals and medical care if necessary. It will use the government dataset to be able to determine which of the hospitals that were found near the user, and determine which location has the best score and option for the user.
+The product is a mobile application that would be able to use user steps data from their smartphone using the Google fit API. The User can see a graph of steps data from http://activityinequality.stanford.edu/ based on Male and Female steps for various age groups to see where their current amount of steps compare.
 
 ### Team
 * Lirik Brucaj: lb91729p@pace.edu
