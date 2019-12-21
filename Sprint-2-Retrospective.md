@@ -1,3 +1,5 @@
+# Product Owner: Dr. Tom Schmidt 
+## Scrum Master: Brandon Joseph
 What Went Well
 * We managed to get most of our tasks done for this weeks sprint
 * The UI has been developed
