@@ -2,7 +2,7 @@ What Went Well
 * We managed to get most of our tasks done for this weeks sprint
 * The UI has been developed
 * Login is also completed
-* GitHub code has been Updated by Bran
+* GitHub code has been Updated 
 * API has also been Developed
 
 Further Notes
