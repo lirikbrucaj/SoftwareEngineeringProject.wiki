@@ -6,7 +6,8 @@ Scrum Master: Laina
 ## What Went Well
 * Created different dev branches for each person on the team
 * Connected everyone's devices and accounts
-* Dug into the information from the database and determined what was needed
+* Create a login with firebase
+* Integrate the database and determine what information was needed
 
 ## What Did Not Go Well
 * Our original focus was too much of a stretch, of using the data to find local hospitals to notify in case of emergencies.
