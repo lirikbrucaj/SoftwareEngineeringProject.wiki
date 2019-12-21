@@ -17,10 +17,10 @@ The product is a mobile application that would be able to use user steps data fr
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1EDRczs_4by40U2zvlON8aTWdDE5wX2k4XMPHvy8WCW8/edit?usp=sharing)
 
 ### Sprint Retrospective
-* Sprint 1
-* Sprint 2
-* Sprint 3
-* Sprint 4
+* [Sprint 1](https://github.com/lirikbrucaj/SoftwareEngineeringProject/wiki/Sprint-1-Retrospective)
+* [Sprint 2](https://github.com/lirikbrucaj/SoftwareEngineeringProject/wiki/Sprint-2-Retrospective)
+* [Sprint 3](https://github.com/lirikbrucaj/SoftwareEngineeringProject/wiki/Sprint-3-Retrospective)
+* [Sprint 4](https://github.com/lirikbrucaj/SoftwareEngineeringProject/wiki/Sprint-4-Retrospective)
 
 ### Tools
 * Communication: Slack
