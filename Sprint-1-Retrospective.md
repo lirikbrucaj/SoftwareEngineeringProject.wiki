@@ -1,5 +1,5 @@
 ## Sprint 1 Retrospective
-Product Ower: Professor Tom Schmidt
+Product Owner: Professor Tom Schmidt
 Scrum Master: Laina
 
 ## What Went Well
