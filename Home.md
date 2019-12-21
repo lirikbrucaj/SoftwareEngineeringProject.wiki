@@ -18,8 +18,9 @@ The product is a mobile application that would be able to use user steps data fr
 
 ### Sprint Retrospective
 * Sprint 1
-* Sprint 1
-* Sprint 1
+* Sprint 2
+* Sprint 3
+* Sprint 4
 
 ### Tools
 * Communication: Slack
