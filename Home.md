@@ -16,6 +16,11 @@ The product is a mobile application that would be able to use user steps data fr
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1d9OS_vsblDT8hnYYz9GupHJSQIbUFeRPdQWj27O2ZjE/edit?usp=sharing)
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1EDRczs_4by40U2zvlON8aTWdDE5wX2k4XMPHvy8WCW8/edit?usp=sharing)
 * [Final Presentation](https://drive.google.com/file/d/1wcjyPvChd3qIQ-NjG7fY_1zhTnkddV1m/view?usp=sharing)
+* [Rubric](https://drive.google.com/file/d/1ywqEs5cGzIAtNvSJwnWlO7VcWjI3-8_-/view?usp=sharing
+)
+* [Write-Up](https://drive.google.com/file/d/1VnbE_0R50io-SMbk1LjpkiOG5eekzheq/view?usp=sharing
+)
+
 
 ### Sprint Retrospective
 * [Sprint 1](https://github.com/lirikbrucaj/SoftwareEngineeringProject/wiki/Sprint-1-Retrospective)
